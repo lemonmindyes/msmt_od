@@ -1,0 +1,6 @@
+train: datasets/images/train
+val: datasets/images/test
+
+names:
+  0: maotuan
+  1: maosi
